@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+bitsandbytes
+numpy
+scipy
+tqdm
+pyyaml
